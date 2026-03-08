@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, Kasina ❤️</title>
+    <meta name="description" content="A heartfelt message for the most special person in my life">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Rose petals layer -->
+    <div class="petals-layer" id="petalsLayer"></div>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation Dots -->
+    <nav class="nav-dots" id="navDots">
+        <a href="#hero" class="nav-dot active" data-section="hero" title="Start"></a>
+        <a href="#apology" class="nav-dot" data-section="apology" title="Apology"></a>
+        <a href="#realization" class="nav-dot" data-section="realization" title="Growth"></a>
+        <a href="#love" class="nav-dot" data-section="love" title="Reasons"></a>
+        <a href="#promise" class="nav-dot" data-section="promise" title="Promise"></a>
+        <a href="#timeline" class="nav-dot" data-section="timeline" title="Journey"></a>
+        <a href="#quiz" class="nav-dot" data-section="quiz" title="Quiz"></a>
+        <a href="#feelings" class="nav-dot" data-section="feelings" title="Feelings"></a>
+        <a href="#rating" class="nav-dot" data-section="rating" title="Rating"></a>
+        <a href="#honesty" class="nav-dot" data-section="honesty" title="Honesty"></a>
+        <a href="#forgiveness" class="nav-dot" data-section="forgiveness" title="Forgive"></a>
+    </nav>
+
+    <!-- ==================== SECTION 1: HERO ==================== -->
+    <section class="section hero-section" id="hero">
+        <div class="hero-content">
+            <div class="stars-container" id="starsContainer"></div>
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="letter-peek">
+                        <span>💌</span>
+                    </div>
+                    <p class="envelope-text">Tap to open</p>
+                </div>
+                <div class="envelope-shadow"></div>
+            </div>
+            <div class="hero-text hidden" id="heroText">
+                <div class="hero-sparkle-ring"></div>
+                <h1 class="hero-title">
+                    <span class="title-line">My Dearest</span>
+                    <span class="title-name" id="heroName">Kasina</span>
+                </h1>
+                <p class="hero-subtitle typewrite" id="heroSubtitle"></p>
+                <div class="hero-date">
+                    <span class="date-icon">📅</span>
+                    <span>February 14, 2026</span>
+                </div>
+                <div class="scroll-hint">
+                    <span>Begin Our Story</span>
+                    <div class="scroll-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 2: THE APOLOGY ==================== -->
+    <section class="section apology-section" id="apology">
+        <div class="section-content">
+            <div class="broken-heart-anim">
+                <div class="heart-piece left">❤️</div>
+                <div class="heart-crack"></div>
+                <div class="heart-piece right">❤️</div>
+            </div>
+            <h2 class="section-title fade-in">I'm So Sorry, Kasina</h2>
+            <div class="apology-letter fade-in">
+                <div class="letter-watermark">💔</div>
+                <p>A year ago, I made the biggest mistake of my life. I broke your trust, I broke your heart, and I
+                    shattered everything we had built together.</p>
+                <p>I know that no amount of words can undo the pain I caused you. I was selfish, I was foolish, and I
+                    didn't realize what I had until I almost lost it — until I almost lost <em>you</em>.</p>
+                <p>I cheated, and there is no excuse for it. I take full responsibility. You deserved the world, and I
+                    gave you heartbreak. That kills me every single day.</p>
+                <p class="highlight-text">I am deeply, truly, and sincerely sorry from the bottom of my heart.</p>
+                <div class="tear-drops">
+                    <span class="tear">💧</span>
+                    <span class="tear" style="--d:0.5s">💧</span>
+                    <span class="tear" style="--d:1s">💧</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 3: REALIZATION ==================== -->
+    <section class="section realization-section" id="realization">
+        <div class="section-content">
+            <div class="lightbulb-icon">
+                <span class="lb-glow">💡</span>
+            </div>
+            <h2 class="section-title fade-in">What This Year Taught Me</h2>
+            <div class="realization-cards">
+                <div class="realize-card fade-in" style="--delay: 0.1s">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">🪞</div>
+                    <h3>I Faced Myself</h3>
+                    <p>I took a hard, painful look at the person I was. I didn't like what I saw. So I decided to change
+                        — not just for you, but to become someone worthy of your love.</p>
+                </div>
+                <div class="realize-card fade-in" style="--delay: 0.3s">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">💎</div>
+                    <h3>You're One In A Billion</h3>
+                    <p>Your love is rare, pure, and precious beyond measure. I was holding a diamond and I almost threw
+                        it away. Never again.</p>
+                </div>
+                <div class="realize-card fade-in" style="--delay: 0.5s">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">🌱</div>
+                    <h3>I've Grown</h3>
+                    <p>This past year has shaped me more than anything. Pain was my teacher, and your absence was the
+                        hardest lesson I ever learned.</p>
+                </div>
+                <div class="realize-card fade-in" style="--delay: 0.7s">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">🔒</div>
+                    <h3>Never. Again.</h3>
+                    <p>I swear on everything I have — I will <strong>never</strong> make that mistake again. You have my
+                        word, my heart, and my entire soul.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 4: REASONS I LOVE HER ==================== -->
+    <section class="section love-section" id="love">
+        <div class="section-content">
+            <h2 class="section-title fade-in">10 Reasons Why I'm Crazy About You</h2>
+            <p class="section-subtitle fade-in">Every single one from my heart, Kasina ❤️</p>
+            <div class="love-reasons">
+                <div class="reason fade-in" style="--delay: 0.05s">
+                    <span class="reason-number">01</span>
+                    <div class="reason-content">
+                        <p>Your smile — it doesn't just light up a room, it lights up my entire universe</p>
+                        <div class="reason-emoji">✨</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.1s">
+                    <span class="reason-number">02</span>
+                    <div class="reason-content">
+                        <p>How incredibly intelligent you are — your mind is as beautiful as your heart</p>
+                        <div class="reason-emoji">🧠</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.15s">
+                    <span class="reason-number">03</span>
+                    <div class="reason-content">
+                        <p>How you make me laugh without even trying — it's like you have this magic power</p>
+                        <div class="reason-emoji">😂</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.2s">
+                    <span class="reason-number">04</span>
+                    <div class="reason-content">
+                        <p>Your laughter — it's the most beautiful sound I've ever heard in my life</p>
+                        <div class="reason-emoji">🎶</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.25s">
+                    <span class="reason-number">05</span>
+                    <div class="reason-content">
+                        <p>The way you make every simple moment feel magical and unforgettable</p>
+                        <div class="reason-emoji">🪄</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.3s">
+                    <span class="reason-number">06</span>
+                    <div class="reason-content">
+                        <p>How I forget the entire world when I see you — nothing else exists, just you</p>
+                        <div class="reason-emoji">🌍</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.35s">
+                    <span class="reason-number">07</span>
+                    <div class="reason-content">
+                        <p>The way you understand me better than anyone else on this planet</p>
+                        <div class="reason-emoji">💕</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.4s">
+                    <span class="reason-number">08</span>
+                    <div class="reason-content">
+                        <p>Your eyes — every time I look into them, I lose myself completely</p>
+                        <div class="reason-emoji">👀</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.45s">
+                    <span class="reason-number">09</span>
+                    <div class="reason-content">
+                        <p>The way you stood by me even when I didn't deserve even a second of your time</p>
+                        <div class="reason-emoji">🫂</div>
+                    </div>
+                </div>
+                <div class="reason fade-in" style="--delay: 0.5s">
+                    <span class="reason-number">10</span>
+                    <div class="reason-content">
+                        <p>Because you are <em>you</em> — perfectly, beautifully, wonderfully you. And that's
+                            everything.</p>
+                        <div class="reason-emoji">💖</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 5: PROMISE ==================== -->
+    <section class="section promise-section" id="promise">
+        <div class="section-content">
+            <div class="promise-ring-container">
+                <div class="ring-glow"></div>
+                <div class="promise-ring">💍</div>
+            </div>
+            <h2 class="section-title fade-in">My Solemn Promise</h2>
+            <div class="promise-scroll fade-in">
+                <div class="scroll-ornament top">✦ ✦ ✦</div>
+                <div class="promise-items">
+                    <p class="promise-item" style="--i:0">I promise to love you unconditionally, every single day.</p>
+                    <p class="promise-item" style="--i:1">I promise to be faithful, loyal, and true — always and
+                        forever.</p>
+                    <p class="promise-item" style="--i:2">I promise to cherish every moment we share together.</p>
+                    <p class="promise-item" style="--i:3">I promise to be the person you deserve.</p>
+                    <p class="promise-item" style="--i:4">I promise to protect your heart like the precious treasure it
+                        is.</p>
+                    <p class="promise-item" style="--i:5">I promise to choose you, every day, for the rest of my life.
+                    </p>
+                    <p class="promise-item highlight" style="--i:6">This is not just a promise. This is my oath to you,
+                        Kasina.</p>
+                </div>
+                <div class="scroll-ornament bottom">✦ ✦ ✦</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 6: TIMELINE ==================== -->
+    <section class="section timeline-section" id="timeline">
+        <div class="section-content">
+            <h2 class="section-title fade-in">Our Story So Far</h2>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item fade-in" style="--delay: 0.1s">
+                    <div class="timeline-dot">
+                        <span class="dot-pulse"></span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">🌟</div>
+                        <h3>The Day We Met</h3>
+                        <p>The most beautiful accident of my life. You walked into my world and painted everything in
+                            color.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" style="--delay: 0.2s">
+                    <div class="timeline-dot">
+                        <span class="dot-pulse"></span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">💬</div>
+                        <h3>First Conversations</h3>
+                        <p>Hours felt like minutes. Your voice became my favorite sound. I knew you were someone
+                            extraordinary.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" style="--delay: 0.3s">
+                    <div class="timeline-dot">
+                        <span class="dot-pulse"></span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">💕</div>
+                        <h3>Falling In Love</h3>
+                        <p>It wasn't sudden — it was like a sunrise. Slowly, gently, you filled my entire world with
+                            warmth.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" style="--delay: 0.4s">
+                    <div class="timeline-dot dark">
+                        <span class="dot-pulse"></span>
+                    </div>
+                    <div class="timeline-content dark">
+                        <div class="timeline-icon">🌧️</div>
+                        <h3>The Storm</h3>
+                        <p>I made the worst mistake. I caused you unimaginable pain. This chapter will haunt me forever,
+                            but it also taught me the most important lesson of my life.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" style="--delay: 0.5s">
+                    <div class="timeline-dot golden">
+                        <span class="dot-pulse golden"></span>
+                    </div>
+                    <div class="timeline-content golden">
+                        <div class="timeline-icon">🌅</div>
+                        <h3>Today — A New Dawn</h3>
+                        <p>I'm standing here, heart in hand, soul wide open, asking for the chance to write our most
+                            beautiful chapter yet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 7: FUN QUIZ ==================== -->
+    <section class="section quiz-section" id="quiz">
+        <div class="section-content">
+            <div class="quiz-header">
+                <span class="quiz-emoji">🎯</span>
+                <h2 class="section-title fade-in">Pop Quiz Time!</h2>
+                <p class="section-subtitle fade-in">Let's see how well you know us, Kasina 😏</p>
+            </div>
+
+            <div class="quiz-container" id="quizContainer">
+                <!-- Question 1 -->
+                <div class="quiz-card active" data-q="1">
+                    <div class="quiz-progress">Question 1 of 5</div>
+                    <h3 class="quiz-question">What do I think about the most? 🤔</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">A</span>
+                            <span>Food 🍕</span>
+                        </button>
+                        <button class="quiz-option" data-correct="true" onclick="handleQuiz(this)">
+                            <span class="option-letter">B</span>
+                            <span>You, obviously! 💖</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">C</span>
+                            <span>Sleep 😴</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">D</span>
+                            <span>My phone 📱</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback hidden"></div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="quiz-card" data-q="2">
+                    <div class="quiz-progress">Question 2 of 5</div>
+                    <h3 class="quiz-question">What's the one thing I'd never trade for anything? 💎</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">A</span>
+                            <span>A billion dollars 💰</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">B</span>
+                            <span>A superpower 🦸</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">C</span>
+                            <span>Fame 🌟</span>
+                        </button>
+                        <button class="quiz-option" data-correct="true" onclick="handleQuiz(this)">
+                            <span class="option-letter">D</span>
+                            <span>Your love ❤️</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback hidden"></div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="quiz-card" data-q="3">
+                    <div class="quiz-progress">Question 3 of 5</div>
+                    <h3 class="quiz-question">When I see you, what happens? 👀</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">A</span>
+                            <span>I wave casually 👋</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">B</span>
+                            <span>I act cool 😎</span>
+                        </button>
+                        <button class="quiz-option" data-correct="true" onclick="handleQuiz(this)">
+                            <span class="option-letter">C</span>
+                            <span>The world disappears, it's just you 🌍💫</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">D</span>
+                            <span>I look away shyly 😳</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback hidden"></div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="quiz-card" data-q="4">
+                    <div class="quiz-progress">Question 4 of 5</div>
+                    <h3 class="quiz-question">If I could go back in time, what would I change? ⏰</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">A</span>
+                            <span>Win the lottery 🤑</span>
+                        </button>
+                        <button class="quiz-option" data-correct="true" onclick="handleQuiz(this)">
+                            <span class="option-letter">B</span>
+                            <span>Take back my mistake & never hurt you 💔➡️❤️</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">C</span>
+                            <span>Become famous 🌟</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">D</span>
+                            <span>Get a pet dinosaur 🦕</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback hidden"></div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="quiz-card" data-q="5">
+                    <div class="quiz-progress">Question 5 of 5</div>
+                    <h3 class="quiz-question">How long do I want to be with you? 💕</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">A</span>
+                            <span>A few years 📅</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">B</span>
+                            <span>Until we're old 👴👵</span>
+                        </button>
+                        <button class="quiz-option" data-correct="true" onclick="handleQuiz(this)">
+                            <span class="option-letter">C</span>
+                            <span>Forever. And then some. ♾️</span>
+                        </button>
+                        <button class="quiz-option" data-correct="false" onclick="handleQuiz(this)">
+                            <span class="option-letter">D</span>
+                            <span>Let's not think that far 🤷</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback hidden"></div>
+                </div>
+
+                <!-- Quiz Result -->
+                <div class="quiz-result hidden" id="quizResult">
+                    <div class="result-emoji">🏆</div>
+                    <h3>You Know Us Perfectly! 💕</h3>
+                    <p class="result-score">Score: <span id="quizScore">0</span>/5</p>
+                    <p class="result-msg" id="quizMsg"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 8: HOW DO YOU FEEL ABOUT ME ==================== -->
+    <section class="section feelings-section" id="feelings">
+        <div class="section-content">
+            <h2 class="section-title fade-in">Okay, Your Turn! 😏</h2>
+            <p class="section-subtitle fade-in">Be honest... or not, I rigged it anyway 😜</p>
+
+            <div class="feelings-questions" id="feelingsContainer">
+                <!-- Feeling 1 -->
+                <div class="feeling-card fade-in" style="--delay: 0.1s">
+                    <h3>Do you still think I'm cute? 🥺</h3>
+                    <div class="feeling-options">
+                        <button class="feel-btn" onclick="handleFeeling(this, '😍 I knew it!')">Yes! 😍</button>
+                        <button class="feel-btn" onclick="handleFeeling(this, '😍 I knew it!')">Very! 🥰</button>
+                        <button class="feel-btn" onclick="handleFeeling(this, '😍 Liar! You love me!')">Nah 😒</button>
+                        <button class="feel-btn" onclick="handleFeeling(this, '😍 I knew it!')">The cutest! 💖</button>
+                    </div>
+                    <div class="feeling-response hidden"></div>
+                </div>
+
+                <!-- Feeling 2 -->
+                <div class="feeling-card fade-in" style="--delay: 0.2s">
+                    <h3>On a scale of 1-10, how much do you miss me when I'm not around? 📊</h3>
+                    <div class="feeling-options">
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'Only 7?! I\'m offended! 😤 (jk love you)')">7 😊</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'Now THAT\'S what I like to hear! 🥳')">10! 💯</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'Hmm... I\'ll take it and make it 100 soon 😏')">8 🤔</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'INFINITY?! Kasina, you\'re making me blush! 🫣❤️')">∞
+                            🤯</button>
+                    </div>
+                    <div class="feeling-response hidden"></div>
+                </div>
+
+                <!-- Feeling 3 -->
+                <div class="feeling-card fade-in" style="--delay: 0.3s">
+                    <h3>What do you miss most about us? 💭</h3>
+                    <div class="feeling-options">
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'Those late night talks were everything 🌙❤️')">Late night
+                            talks 🌙</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'We really do have the best laughs 😂💕')">Our laughs
+                            😂</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'Those are MY favorite moments too 🥺')">The hugs 🤗</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'PERFECT ANSWER! ✨ You\'re getting all of it back!')">Everything
+                            🥺</button>
+                    </div>
+                    <div class="feeling-response hidden"></div>
+                </div>
+
+                <!-- Feeling 4 -->
+                <div class="feeling-card fade-in" style="--delay: 0.4s">
+                    <h3>What's my best quality? 😇</h3>
+                    <div class="feeling-options">
+                        <button class="feel-btn" onclick="handleFeeling(this, 'Aww, I try my best for you! 🥺')">How
+                            caring you are 💗</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'I make you laugh? That makes ME happy! 😊')">Your humor
+                            😄</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'You really think so? 🥹 Coming from you, that means everything!')">Your
+                            honesty 💯</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'Even my stubbornness?! You really do love me! 😂❤️')">Everything
+                            lol 🤷‍♀️</button>
+                    </div>
+                    <div class="feeling-response hidden"></div>
+                </div>
+
+                <!-- Feeling 5 -->
+                <div class="feeling-card fade-in" style="--delay: 0.5s">
+                    <h3>Can you picture us growing old together? 👴👵</h3>
+                    <div class="feeling-options">
+                        <button class="feel-btn" onclick="handleFeeling(this, 'Then let\'s make it happen! 🏡❤️')">Yes!
+                            🥰</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'I\'ll be the annoying old partner who still flirts with you 😏')">With
+                            matching rocking chairs! 🪑</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'I\'ll wait for you to imagine it... got it now? It\'s beautiful right? 😊')">Maybe...
+                            🤔</button>
+                        <button class="feel-btn"
+                            onclick="handleFeeling(this, 'DEAL! I\'ll hold you to this! No take-backs! 🤝💖')">100% yes!
+                            💕</button>
+                    </div>
+                    <div class="feeling-response hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 9: RATE ME ==================== -->
+    <section class="section rating-section" id="rating">
+        <div class="section-content">
+            <h2 class="section-title fade-in">Rate Me As Your Boyfriend 📊</h2>
+            <p class="section-subtitle fade-in">Drag the slider and be "honest" 😏</p>
+
+            <div class="rating-container fade-in" style="--delay: 0.2s">
+                <div class="rating-slider-container">
+                    <input type="range" min="1" max="10" value="5" class="rating-slider" id="ratingSlider">
+                    <div class="slider-track" id="sliderTrack">
+                        <div class="slider-fill" id="sliderFill"></div>
+                    </div>
+                    <div class="slider-labels">
+                        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                        <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                    </div>
+                </div>
+
+                <div class="rating-display">
+                    <div class="rating-number" id="ratingNumber">5</div>
+                    <div class="rating-text" id="ratingText">Hmm, keep going...</div>
+                </div>
+
+                <button class="btn btn-submit-rating" id="submitRating" onclick="submitRating()">
+                    Submit Rating ⭐
+                </button>
+
+                <div class="rating-result hidden" id="ratingResult">
+                    <div class="result-animation">
+                        <div class="rating-stars">⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐</div>
+                        <h3 class="final-rating">10/10! 💖</h3>
+                        <p class="rating-message"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 10: HONESTY NOTE ==================== -->
+    <section class="section honesty-section" id="honesty">
+        <div class="section-content">
+            <div class="honesty-icon fade-in">🤖❤️</div>
+            <h2 class="section-title fade-in">A Quick Note of Honesty</h2>
+            <div class="honesty-card fade-in" style="--delay: 0.2s">
+                <div class="honesty-glow"></div>
+                <p class="honesty-main">Yes, I used AI to help me build this website.</p>
+                <div class="honesty-divider">
+                    <span>BUT</span>
+                </div>
+                <p class="honesty-heart">Every single word, every emotion, every reason I listed — they are <strong>100%
+                        real</strong>. They come from <strong>my heart</strong>, from what I genuinely feel for you,
+                    Kasina.</p>
+                <p class="honesty-detail">The AI helped me build the page. But it couldn't have written a single line if
+                    these feelings weren't already burning inside me. These aren't generated emotions — they're
+                    <em>my</em> emotions. My love. My regret. My promise.</p>
+                <p class="honesty-final">Technology built the canvas.<br><strong>My love painted every pixel.</strong>
+                    🎨❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 11: FORGIVENESS ==================== -->
+    <section class="section forgiveness-section" id="forgiveness">
+        <div class="section-content">
+            <div class="big-heart-bg">❤️</div>
+            <h2 class="section-title fade-in">Kasina...</h2>
+            <p class="forgive-question fade-in">Can you find it in your beautiful heart to forgive me?</p>
+            <div class="forgive-buttons fade-in" id="forgiveButtonsContainer">
+                <button class="btn btn-yes btn-glow" id="forgiveYes">Yes, I Forgive You ❤️</button>
+                <button class="btn btn-no" id="forgiveNo">No 💔</button>
+            </div>
+            <div class="forgive-message hidden" id="forgiveMessage">
+                <div class="heart-burst" id="heartBurst"></div>
+                <h2>Thank You, Kasina! 🥺❤️</h2>
+                <p>You have no idea how much this means to me. I will spend every single day proving that your
+                    forgiveness was not wasted. I love you more than words could ever say.</p>
+                <div class="scroll-hint" style="margin-top: 30px;">
+                    <span>One more thing...</span>
+                    <div class="scroll-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 12: BE MY VALENTINE ==================== -->
+    <section class="section valentine-section hidden" id="valentine">
+        <div class="section-content">
+            <div class="valentine-rose-container">
+                <span class="v-rose">🌹</span>
+                <span class="v-rose r2">🌹</span>
+                <span class="v-rose r3">🌹</span>
+            </div>
+            <h2 class="section-title fade-in valentine-title">One Last Question...</h2>
+            <p class="valentine-question fade-in">
+                <span class="kasina-name">Kasina,</span><br>
+                Will You Be My Valentine? 💝
+            </p>
+            <div class="valentine-buttons fade-in" id="valentineButtonsContainer">
+                <button class="btn btn-valentine-yes btn-glow" id="valentineYes">YES! 💖</button>
+                <button class="btn btn-valentine-no" id="valentineNo">No 😢</button>
+            </div>
+            <div class="valentine-celebration hidden" id="valentineCelebration">
+                <h2 class="celebration-title">You Made Me The Happiest Person Alive!</h2>
+                <div class="celebration-emojis">🎉💖🎊💕🎆💗🎇💝🥳</div>
+                <p class="celebration-text">Happy Valentine's Day, my love! Here's to us, to our future, and to a love
+                    story that only gets more beautiful with every page. I love you more than the stars love the night
+                    sky.</p>
+                <div class="fireworks" id="fireworks"></div>
+                <div class="final-message">
+                    <p class="forever-text">Forever & Always Yours,</p>
+                    <p class="signature">With All My Love ❤️</p>
+                    <div class="infinity-symbol">∞</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Counter -->
+    <div class="love-counter hidden" id="loveCounter">
+        <p>💖 Love taps: <span id="loveCount">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
